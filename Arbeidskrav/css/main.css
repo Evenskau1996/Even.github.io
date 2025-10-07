@@ -1,0 +1,58 @@
+/* Felles stil for bursdagsforsiden */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: lightgoldenrodyellow; 
+
+/* Flex-container for sentrering */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  position: relative;
+}
+
+/* Velkomsttekst */
+.welcome-text {
+  font-size: 2.5rem;
+  color: gold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Dør-område */
+.door-area {
+  position: relative;
+}
+
+/* Dørbilde */
+.door {
+  width: 600px;
+  transition: transform 0.3s ease;
+}
+
+/* Interaksjon: zoom ved hover */
+.door:hover {
+  transform: scale(1.05);
+}
+
+/* Lenke som ser ut som knapp */
+.door-link {
+  margin-top: 20px;
+  background-color: #d6336c;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+}
+
+/* Interaksjon: fargeendring ved hover */
+.door-link:hover {
+  background-color: #a61e4d;
+}
